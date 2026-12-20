@@ -58,3 +58,22 @@ And here's the price (it went up so much due to assembly fee)
 <img width="1104" height="751" alt="image" src="https://github.com/user-attachments/assets/00cba998-47b0-49b1-acbe-b5008bd46ed8" />
 
 <img width="1116" height="879" alt="image" src="https://github.com/user-attachments/assets/2de9a648-7869-4044-8811-c1fe3d94c6fe" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# PS
+<img width="495" height="318" alt="image" src="https://github.com/user-attachments/assets/d358b7a1-d0af-4344-99e5-f7aef9b4aaef" />
+
+This is a joke, don't reject my project because of this pls, I work so hard on it
